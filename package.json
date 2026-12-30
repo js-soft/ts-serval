@@ -38,17 +38,17 @@
         "reflect-metadata": "^0.2.2"
     },
     "devDependencies": {
-        "@js-soft/eslint-config-ts": "2.0.21",
-        "@js-soft/license-check": "1.0.18",
+        "@js-soft/eslint-config-ts": "2.0.22",
+        "@js-soft/license-check": "1.0.19",
         "@types/chai": "5.2.3",
         "@types/lodash": "4.17.28",
         "@types/mocha": "10.0.10",
         "@types/node": "26.6.12",
-        "bt-runner": "4.0.35",
+        "bt-runner": "4.0.36",
         "buffer": "6.0.3",
         "chai": "6.3.0",
         "dependency-cruiser": "18.9.1",
-        "enhanced-publish": "1.1.26",
+        "enhanced-publish": "1.1.27",
         "eslint": "10.17.0",
         "mocha": "12.0.3",
         "mocha-param": "2.0.1",
@@ -58,8 +58,8 @@
         "tsconfig-paths": "4.2.0",
         "typescript": "6.0.3",
         "typescript-eslint": "8.76.0",
-        "webpack": "5.114.1",
-        "webpack-cli": "7.3.3"
+        "webpack": "5.114.4",
+        "webpack-cli": "7.3.4"
     },
     "publishConfig": {
         "access": "public",
